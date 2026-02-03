@@ -1,0 +1,45 @@
+{
+  "name": "spa-module-generator",
+  "displayName": "SPA Module Generator",
+  "description": "Генерация структуры модуля для Project Template Frontend SPA React",
+  "version": "0.1.0",
+  "publisher": "spa-template",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Snippets"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "spa-module.generate",
+        "title": "SPA Module: сгенерировать структуру модуля"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "spa-module.generate",
+        "key": "ctrl+alt+shift+g",
+        "mac": "cmd+alt+shift+g"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint src --ext ts",
+    "package": "npm run compile && vsce package --no-dependencies"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^3.2.1",
+    "@types/node": "^20.10.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {}
+}
